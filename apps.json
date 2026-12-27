@@ -1,0 +1,25 @@
+{
+  "storeName": "Cyber Store",
+  "apps": [
+    {
+      "id": "money",
+      "name": "Money Tracker",
+      "developer": "Cyber",
+      "shortDesc": "Track every rupee.",
+      "description": "Inventory, Billing & PDF Invoices:\nItem catalog with primary and secondary units, GST/tax-inclusive and exclusive pricing, live profit margin and stock value previews, low-stock and out-of-stock alerts, stock-in/out history, cart checkout, sales history, and printable PDF invoices.\n\nSuppliers:\nDedicated supplier ledger with dashboard summaries, balance tracking, and transaction history.\n\nEmployees & Attendance:\nEmployee directory, payroll and payment ledger, and daily/monthly attendance tracking.",
+      "whatsNew": "Bug fixes and performance improvements.",
+      "icon": "icons/moneyicon.png",
+      "screenshots": [
+        "screenshots/track0.jpg",
+        "screenshots/track1.jpg",
+        "screenshots/track2.jpg",
+        "screenshots/track3.jpg"
+      ],
+      "download": "",
+      "version": "1.0.0",
+      "size": "9.41 MB",
+      "android": "11+",
+      "updated": "2026-12-20"
+    }
+  ]
+}
