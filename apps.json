@@ -1,9 +1,5 @@
 {
-  "apps": [
-    {
       "id": "money",
       "name": "Money Tracker",
       "json": "https://github.com/Cyberkillert/appstore.git/money.json"
     }
-  ]
-}

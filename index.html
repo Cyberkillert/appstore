@@ -2,14 +2,54 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>App Store</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7faf8" id="meta-theme">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Cyber Store</title>
+<script>
+(() => {
+  try {
+    const t = localStorage.getItem('theme');
+    const r = document.documentElement;
+    if (t === 'light' || t === 'dark') r.dataset.theme = t;
+    const dark = t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches);
+    const m = document.getElementById('meta-theme');
+    if (m) m.setAttribute('content', dark ? '#0a0f0e' : '#f7faf8');
+  } catch {}
+})();
+</script>
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
-<main class="wrap" id="app"></main>
-<div id="zoom"><img alt="Screenshot"></div>
-<script src="script.js"></script>
+<main class="wrap" id="app">
+  <div class="skel-wrap" aria-label="Loading">
+    <div class="skel-head"></div>
+    <div class="skel-bar"></div>
+    <div class="skel-group">
+      <div class="skel-card"></div>
+      <div class="skel-card"></div>
+    </div>
+  </div>
+</main>
+
+<div id="zoom" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+  <div class="z-backdrop" id="z-backdrop"></div>
+  <div class="z-top">
+    <span class="z-count num" id="z-count"></span>
+    <button type="button" class="z-close" id="z-close" data-spring="icon" aria-label="Close">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <button type="button" class="z-nav prev" id="z-prev" data-spring="icon" aria-label="Previous screenshot">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+  </button>
+  <img id="z-img" alt="Screenshot" draggable="false">
+  <button type="button" class="z-nav next" id="z-next" data-spring="icon" aria-label="Next screenshot">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+  </button>
+</div>
+
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<script src="script.js?v=11"></script>
 </body>
 </html>
