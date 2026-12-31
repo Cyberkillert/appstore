@@ -404,7 +404,7 @@
     $('#app').innerHTML = `
       <header class="top">
         <div class="top-row">
-          <h1>${esc(data.storeName || 'Cyber Store')}</h1>
+          <h1>${esc(data.storeName || 'WEB STORE')}</h1>
           <div class="top-actions">
             <a class="icon-btn" href="#credits" data-spring="icon" aria-label="Credits" title="Credits">${ICO.info}</a>
             <button type="button" class="icon-btn" id="theme-btn" data-spring="icon" aria-label="Toggle theme"></button>
@@ -546,7 +546,7 @@
 
   function renderView() {
     const r = parseRoute();
-    const store = data.storeName || 'Cyber Store';
+    const store = data.storeName || 'WEB STORE';
 
     if (lastView === 'home' && r.view !== 'home') homeScrollY = window.scrollY;
 
