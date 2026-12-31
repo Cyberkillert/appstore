@@ -1,5 +1,19 @@
 {
+  "apps": [
+    {
       "id": "money",
       "name": "Money Tracker",
-      "json": "https://github.com/Cyberkillert/appstore.git/money.json"
+      "json": "https://raw.githubusercontent.com/Cyberkillert/appstore/main/money.json"
+    },
+    {
+      "id": "spotcast",
+      "name": "SpotCast",
+      "json": "https://raw.githubusercontent.com/Cyberkillert/SpotCast/main/spotcast.json"
+    },
+    {
+      "id": "directdrop",
+      "name": "DirectDrop",
+      "json": "https://raw.githubusercontent.com/MGXARNAB/DirectDrop/main/myapp.json"
     }
+  ]
+}
