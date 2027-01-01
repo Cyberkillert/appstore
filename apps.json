@@ -14,6 +14,11 @@
       "id": "directdrop",
       "name": "DirectDrop",
       "json": "https://raw.githubusercontent.com/MGXARNAB/DirectDrop/main/myapp.json"
+    },
+    {
+      "id": "PulseDial",
+      "name": "PulseDial",
+      "json": "https://github.com/MGXARNAB/PulseDial/blob/main/info/pulsedial-info.json"
     }
   ]
 }
